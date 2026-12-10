@@ -31,7 +31,7 @@ async function askQuestion() {
     try {
 
         // Send question to Python Flask backend
-        const response = await fetch("/api/ask", {
+        const response = await fetch("https://cosmicoracle.onrender.com/api/ask", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
