@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magic 8-Ball | Your Cosmic Bestie</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="sparkles"></div>
+
+    <header>
+        <div class="logo">✧ COSMIC BESTIE ✧</div>
+        <div class="tagline">A little magic, a little mystery ♡</div>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <p class="eyebrow">✦ YOUR PERSONAL UNIVERSE ✦</p>
+            <h1>Ask the universe,<br>
+                <span>bestie.</span>
+            </h1>
+            <p class="subtitle">
+                Got a question on your mind?
+                Let the universe spill the tea. 🔮
+            </p>
+        </section>
+
+        <section class="magic-section">
+
+            <div class="magic-ball">
+                <div class="ball-shine"></div>
+                <div class="ball-window">
+                    <span>8</span>
+                </div>
+            </div>
+
+            <div class="question-card">
+
+                <label for="question">WHAT'S ON YOUR MIND? 💭</label>
+
+                <input
+                    type="text"
+                    id="question"
+                    placeholder="Will my dreams come true?"
+                    maxlength="200"
+                    autocomplete="off"
+                >
+
+                <button id="askBtn">
+                    Reveal My Fate ✨
+                </button>
+
+                <p class="hint">
+                    Ask anything. Trust the magic. ♡
+                </p>
+
+            </div>
+
+            <div class="answer-card" id="answerCard" aria-live="polite">
+                <p class="answer-label">THE UNIVERSE SAYS...</p>
+                <h2 id="answer">Your answer awaits ✨</h2>
+            </div>
+
+        </section>
+
+        <section class="history-section">
+
+            <div class="history-heading">
+                <h2>Cosmic Tea ☕</h2>
+                <button id="clearBtn">Clear history</button>
+            </div>
+
+            <div id="historyList">
+                <p class="empty-history">
+                    Your cosmic secrets will appear here ♡
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Made with ♡ and a little cosmic energy.
+        <p>© 2026 Cosmic Bestie | Magic 8-Ball</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>

@@ -1,0 +1,360 @@
+/* =================================
+   COSMIC BESTIE - MAGIC 8 BALL
+   Pastel Gen Z Aesthetic
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    min-height: 100vh;
+    color: #55445f;
+    background:
+        radial-gradient(circle at 15% 20%, #ffe0ed, transparent 35%),
+        radial-gradient(circle at 85% 15%, #e2d8ff, transparent 35%),
+        linear-gradient(135deg, #fff0f5, #eee8ff, #e2f3ff);
+    overflow-x: hidden;
+}
+
+/* Header */
+
+header {
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.logo {
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    color: #a16eb5;
+}
+
+.tagline {
+    font-size: 12px;
+    margin-top: 8px;
+    color: #987eaa;
+}
+
+/* Main container */
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Introduction */
+
+.intro {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.eyebrow {
+    color: #b17bc6;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 8vw, 65px);
+    line-height: 1.15;
+    margin: 15px 0;
+    color: #76548e;
+}
+
+h1 span {
+    color: #e58ab5;
+}
+
+.subtitle {
+    color: #927b9e;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Magic Ball */
+
+.magic-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.magic-ball {
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 25%, #55516b, #191727 75%);
+    box-shadow:
+        0 20px 45px #8f72aa55,
+        inset -10px -15px 25px #00000055,
+        inset 5px 5px 20px #ffffff33;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    animation: float 4s ease-in-out infinite;
+    margin: 15px 0 30px;
+}
+
+.ball-shine {
+    position: absolute;
+    width: 45px;
+    height: 18px;
+    background: #ffffff55;
+    border-radius: 50%;
+    top: 35px;
+    left: 42px;
+    transform: rotate(-35deg);
+    filter: blur(5px);
+}
+
+.ball-window {
+    width: 82px;
+    height: 82px;
+    background: radial-gradient(circle, #d6c5ff, #8b6bc0);
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 20px #c9a8ff;
+}
+
+.ball-window span {
+    color: white;
+    font-size: 42px;
+    font-family: 'Playfair Display', serif;
+}
+
+/* Question card */
+
+.question-card {
+    width: 100%;
+    max-width: 510px;
+    background: #ffffffa8;
+    border: 1px solid #ffffff;
+    border-radius: 25px;
+    padding: 30px;
+    box-shadow: 0 12px 40px #a68bb522;
+    backdrop-filter: blur(15px);
+    text-align: center;
+}
+
+.question-card label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    color: #9a70b0;
+}
+
+.question-card input {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #e8d8f3;
+    border-radius: 14px;
+    outline: none;
+    background: #fffaff;
+    font-size: 14px;
+    color: #70577f;
+    font-family: inherit;
+}
+
+.question-card input:focus {
+    border-color: #c394db;
+    box-shadow: 0 0 0 3px #ead8f5;
+}
+
+.question-card button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 16px;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(100deg, #e9a1c4, #a98bdc);
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 7px 20px #c58ec755;
+}
+
+.question-card button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px #c58ec777;
+}
+
+.question-card button:active {
+    transform: scale(0.97);
+}
+
+.hint {
+    font-size: 11px;
+    margin-top: 15px;
+    color: #a48bad;
+}
+
+/* Answer card */
+
+.answer-card {
+    width: 100%;
+    max-width: 510px;
+    margin-top: 25px;
+    padding: 25px;
+    background: #ffffff99;
+    border: 1px solid white;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px #a68bb522;
+    min-height: 115px;
+    transition: 0.3s;
+}
+
+.answer-label {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #b17bc6;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.answer-card h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    color: #875e9e;
+}
+
+.answer-card.reveal {
+    animation: reveal 0.5s ease;
+}
+
+/* History section */
+
+.history-section {
+    max-width: 510px;
+    margin: 45px auto;
+    padding: 25px;
+    background: #ffffff88;
+    border: 1px solid white;
+    border-radius: 22px;
+}
+
+.history-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.history-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: #805d99;
+    font-size: 22px;
+}
+
+.history-heading button {
+    border: none;
+    background: #f6e5f3;
+    color: #a06caa;
+    padding: 9px 13px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.history-item {
+    padding: 13px;
+    margin-bottom: 10px;
+    background: #fff9ff;
+    border-radius: 12px;
+    border-left: 3px solid #d9a6df;
+    overflow-wrap: anywhere;
+}
+
+.history-item p {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.history-item .history-answer {
+    color: #a16eb5;
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+.empty-history {
+    font-size: 13px;
+    color: #a48bad;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    font-size: 12px;
+    color: #987eaa;
+    line-height: 2;
+}
+
+/* Animations */
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes reveal {
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 600px) {
+    .container {
+        padding: 15px;
+    }
+
+    .magic-ball {
+        width: 155px;
+        height: 155px;
+    }
+
+    .ball-window {
+        width: 70px;
+        height: 70px;
+    }
+
+    .question-card {
+        padding: 22px;
+    }
+
+    .history-heading h2 {
+        font-size: 18px;
+    }
+}
